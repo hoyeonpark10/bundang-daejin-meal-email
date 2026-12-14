@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-13 14:08",
+  "generated_at": "2026-12-14 13:17",
   "days": [
-    {
-      "date": "2026-12-13",
-      "weekday": "일",
-      "meals": {
-        "중식": null,
-        "석식": null
-      }
-    },
     {
       "date": "2026-12-14",
       "weekday": "월",
@@ -968,6 +960,14 @@
     {
       "date": "2027-01-11",
       "weekday": "월",
+      "meals": {
+        "중식": null,
+        "석식": null
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "화",
       "meals": {
         "중식": null,
         "석식": null
